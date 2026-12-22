@@ -68,7 +68,7 @@ Static WebP thumbnails of animated demos are extracted frames from the correspon
 
 - The header and favicon use AVG's actual Instagram profile image, and the homepage and People page feature recent photos from AVG's own Instagram posts.
 - Current member research interests and confirmed PhD roles, and alumni positions, reflect Fatma's supplied updates. Taher Anjary's current position remains unspecified.
-- All 26 selected publication records have a local thumbnail. `thumbnail_source` in each record identifies the original project figure, demo, or paper PDF; several previews are figures directly rasterized from their papers. The figures are used as published, without generating synthetic results.
+- All 27 selected publication records have a local thumbnail. `thumbnail_source` in each record identifies the original project figure, demo, or paper PDF; several previews are figures directly rasterized from their papers. The figures are used as published, without generating synthetic results.
 - Official project websites are linked when found. Where a dedicated page could not be verified, use the official project/code repository, author publication page, or paper link. The preview displays static thumbnails to keep the publication list fast, and project cards retain optional click-to-play research demos.
 - `events` contains local group photos and direct links to the original Instagram posts. Confirm the photos are approved for reuse on the public website.
 - To change alumni positions, edit each object in the `alumni` array; to update the logo edit `assets/brand/avg-logo.jpg`.

@@ -55,7 +55,7 @@
     {
       "name": "Track-On",
       "title": "Online point tracking with memory",
-      "venue": "ICLR 2025 · TPAMI 2026 · CVPR 2026",
+      "venue": "ICLR 2025 · TPAMI 2026 · CVPR 2026 Highlight",
       "topic": "perception",
       "description": "Tracking points over long videos as frames arrive, maintaining a memory of past observations and learning from reliable pseudo-labels in real videos.",
       "image": "assets/projects/track-on.webp",
@@ -86,7 +86,7 @@
     {
       "name": "RELACS / COCA",
       "title": "Learning driving rewards from counterfactuals",
-      "venue": "Preprint · 2026",
+      "venue": "ACCV Oral · 2026",
       "topic": "reliability",
       "description": "RELACS scores driving behavior from videos, trained using counterfactual rollouts generated in CARLA. COCA provides the data for learning and evaluating such behavior.",
       "links": {
@@ -127,7 +127,7 @@
     {
       "name": "O1O",
       "title": "Identifying unknown objects",
-      "venue": "ACCV 2024",
+      "venue": "ACCV Oral · 2024",
       "topic": "reliability",
       "description": "Learning to group known semantic classes so that unusual objects can be detected as the odd one out.",
       "image": "assets/projects/o1o.png",
@@ -168,7 +168,7 @@
     },
     {
       "year": 2026,
-      "venue": "Preprint",
+      "venue": "ACCV Oral",
       "title": "Counterfactual Reward Learning for Autonomous Driving",
       "authors": "Eray Çakar, Shadi Hamdan, Jiazhi Yang, Tianyu Li, Hongyang Li, Fatma Güney",
       "topic": "reliability",
@@ -196,7 +196,7 @@
     },
     {
       "year": 2026,
-      "venue": "CVPR",
+      "venue": "CVPR Highlight",
       "title": "Real-World Point Tracking with Verifier-Guided Pseudo-Labeling",
       "authors": "Görkay Aydemir, Fatma Güney, Weidi Xie",
       "topic": "perception",
@@ -251,7 +251,7 @@
     },
     {
       "year": 2026,
-      "venue": "BMVC",
+      "venue": "BMVC Oral",
       "title": "FlowIt: Global Matching via Hierarchical Transformers and Optimal Transport for Optical Flow",
       "authors": "Sadra Safadoust, Fabio Tosi, Matteo Poggi, Fatma Güney",
       "topic": "perception",
@@ -305,7 +305,7 @@
     },
     {
       "year": 2025,
-      "venue": "BMVC 2025",
+      "venue": "BMVC",
       "title": "Mapping like a Skeptic: Probabilistic BEV Projection for Online HD Mapping",
       "authors": "Fatih Erdoğan, Merve Rabia Barın, Fatma Güney",
       "topic": "perception",
@@ -371,7 +371,7 @@
     },
     {
       "year": 2024,
-      "venue": "ACCV",
+      "venue": "ACCV Oral",
       "title": "O1O: Grouping of Known Classes to Identify Unknown Objects as Odd-One-Out",
       "authors": "Mısra Yavuz, Fatma Güney",
       "topic": "reliability",
@@ -412,7 +412,7 @@
     },
     {
       "year": 2024,
-      "venue": "Preprint",
+      "venue": "ECCV Workshop",
       "title": "Robust Bird's Eye View Segmentation by Adapting DINOv2",
       "authors": "Merve Rabia Barın, Görkay Aydemir, Fatma Güney",
       "topic": "perception",
@@ -505,6 +505,19 @@
       },
       "thumbnail": "assets/publications/paper-25.webp",
       "thumbnail_source": "https://kuis-ai.github.io/slamp/resources/method.jpg"
+    },
+    {
+      "year": 2021,
+      "venue": "3DV",
+      "title": "Self-Supervised Monocular Scene Decomposition and Depth Estimation",
+      "authors": "Sadra Safadoust, Fatma Güney",
+      "topic": "perception",
+      "links": {
+        "Project": "https://kuis-ai.github.io/monodepthseg/",
+        "Paper": "https://arxiv.org/abs/2110.11275"
+      },
+      "thumbnail": "assets/publications/paper-26.webp",
+      "thumbnail_source": "https://kuis-ai.github.io/monodepthseg/resources/overview.png"
     }
   ],
   "people": [
@@ -637,7 +650,7 @@
     },
     {
       "date": "Dec 2026",
-      "title": "RELACS and the COCA dataset",
+      "title": "RELACS at ACCV 2026 (Oral)",
       "description": "New work on counterfactual reward learning for autonomous driving, with an open synthetic driving dataset.",
       "link": "https://arxiv.org/abs/2612.10382"
     },
@@ -649,7 +662,7 @@
     },
     {
       "date": "2026",
-      "title": "Real-world point tracking at CVPR 2026",
+      "title": "Real-world point tracking at CVPR 2026 (Highlight)",
       "description": "Verifier-guided pseudo-labeling enables learning from real-world videos for point tracking.",
       "link": "https://arxiv.org/abs/2603.12217"
     },

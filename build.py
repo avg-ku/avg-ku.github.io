@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Build the static lab website from content.json. No packages required."""
 from pathlib import Path
-import html, json
+import base64, html, json
 
 ROOT=Path(__file__).resolve().parent
 data=json.loads((ROOT/'content.json').read_text(encoding='utf-8'))
 lab=data['lab']
+logo_uri='data:image/jpeg;base64,'+base64.b64encode((ROOT/'assets/brand/avg-logo.jpg').read_bytes()).decode('ascii')
 E=lambda v:html.escape(str(v),quote=True)
 nav=[('index.html','Home'),('research.html','Research'),('publications.html','Publications'),('people.html','People'),('news.html','News'),('join.html','Join us')]
 def link(url,text,cls=''):
@@ -16,7 +17,7 @@ def links(items):
 def button(url,label,secondary=False):
     return f'<a class="button{" secondary" if secondary else ""}" href="{E(url)}">{E(label)} <span class="arrow" aria-hidden="true">↗</span></a>'
 def brand():
-    return '<a href="index.html" class="brand" aria-label="Autonomous Vision Group home"><img class="brand-mark" src="assets/brand/avg-logo.jpg" alt="" width="52" height="52"><span class="brand-text">Autonomous Vision Group<small>Koç University · KUIS AI</small></span></a>'
+    return f'<a href="index.html" class="brand" aria-label="Autonomous Vision Group home"><img class="brand-mark" src="{logo_uri}" alt="AVG logo" width="52" height="52" loading="eager" fetchpriority="high"><span class="brand-text">Autonomous Vision Group<small>Koç University · KUIS AI</small></span></a>'
 def base(file,title,desc,body):
     n=''.join(f'<a href="{p}"'+(' class="nav-join"' if p=='join.html' else '')+(' aria-current="page"' if p==file else '')+f'>{name}</a>' for p,name in nav)
     return f'''<!doctype html>
@@ -51,7 +52,7 @@ def news(n):
 def grant():
     return '''<div class="grant"><div><p class="grant-kicker">ERC Starting Grant · 2023–2028</p><h2>ENSURE</h2><p>ENabling Self-Driving in Uncertain Real Environments. We study how autonomous systems can reason about uncertainty, anticipate consequences and drive more safely in complex situations.</p></div><a href="https://ufukavrupa.org.tr/en/success-stories/fatma-guney-i-erc-2023-starting-grant-i-ensure-i-enabling-self-driving-uncertain">About the project ↗</a></div>'''
 def event_card(event):
-    return f'<a class="event-card" href="{E(event["url"])}"><img src="{E(event["image"])}" alt="{E(event["title"])}" loading="lazy"><span class="event-caption"><strong>{E(event["title"])}</strong><span>{E(event["date"])}</span></span></a>'
+    return f'<a class="event-card" href="{E(event["url"])}"><img src="{E(event["image"])}" alt="{E(event["title"])}" loading="lazy"><div class="event-caption"><div class="event-title"><strong>{E(event["title"])}</strong></div> <div class="event-date">{E(event["date"])}</div></div></a>'
 def life_home():
     event=data['events'][0]
     return f'<section class="section">{sectionhead("Life at AVG","Research, conferences and time together.","people.html#life","Photo gallery")}<div class="life-feature">{event_card(event)}<div class="life-copy"><h3>Research is a team effort.</h3><p>Meet the people behind the work and see what we are up to beyond the lab.</p><div class="button-row">{button("people.html","Meet the team")}{button(lab["instagram"],"Instagram",True)}</div></div></div></section>'
@@ -59,8 +60,8 @@ def life_gallery():
     return f'<section class="life-gallery" id="life">{sectionhead("Life at AVG",url=lab["instagram"],label="Instagram")}<div class="event-grid">{"".join(event_card(e) for e in data["events"])}</div></section>'
 def alumnus(a):
     name=link(a["website"],a["name"]) if a.get("website") else E(a["name"])
-    position=f'<span class="alumni-position">{E(a["role"])} · {E(a["institution"])}</span>' if a.get("role") else ''
-    return f'<li><strong>{name}</strong>{position}</li>'
+    position=f'<div class="alumni-position">{E(a["role"])} · {E(a["institution"])}</div>' if a.get("role") else ''
+    return f'<li><div class="alumni-name"><strong>{name}</strong></div> {position}</li>'
 hero_visual='''<div class="hero-visual" aria-label="Selected research demonstrations"><a class="hero-tile main" href="research.html#track-on"><img src="assets/projects/track-on.webp" alt="Track-On point trajectories overlaid on a mountain biker"><div class="tile-label"><strong>Track-On</strong><span>Online point tracking</span></div></a><a class="hero-tile recon" href="research.html#warprf"><img src="assets/projects/warprf-truck.jpg" alt="A 3D reconstruction of a vehicle from WarpRF"><div class="tile-label"><strong>WarpRF</strong><span>3D reconstruction</span></div></a><a class="hero-tile" href="research.html#pre-act"><img src="assets/projects/preact.webp" alt="A driving scene and risk curve from PRE-ACT"><div class="tile-label"><strong>PRE-ACT</strong><span>Risk anticipation</span></div></a></div>'''
 home=f'''<div class="container"><section class="hero"><div class="hero-grid"><div><p class="eyebrow">Koç University · KUIS AI Center</p><h1>Autonomous <br>Vision Group</h1><p class="intro">We develop computer vision and machine learning methods that help autonomous systems perceive, predict and act in dynamic, uncertain environments.</p><div class="button-row">{button("research.html","Explore our research")}{button("join.html","Join the group",True)}</div></div>{hero_visual}</div></section>
 <div class="affiliation-bar"><strong>Led by Prof. Fatma Güney</strong><span class="aff-divider" aria-hidden="true"></span><span>Computer Engineering, Koç University</span><span class="aff-divider" aria-hidden="true"></span><a href="people.html">Meet the team →</a></div>
