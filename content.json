@@ -1,0 +1,570 @@
+{
+  "lab": {
+    "name": "Autonomous Vision Group",
+    "short_name": "AVG",
+    "institution": "Koç University · KUIS AI Center",
+    "location": "Istanbul, Türkiye",
+    "email": "fguney@ku.edu.tr",
+    "scholar": "https://scholar.google.com/citations?user=g3UitywAAAAJ&hl=en",
+    "dblp": "https://dblp.org/pid/27/11433.html",
+    "instagram": "https://instagram.com/avg_ku/",
+    "x": "https://x.com/ftm_guney",
+    "university": "https://www.ku.edu.tr/",
+    "ai_center": "https://ai.ku.edu.tr/",
+    "github": "https://github.com/KUIS-AI"
+  },
+  "topics": [
+    {
+      "name": "Perception in 3D and motion",
+      "slug": "perception",
+      "description": "Streaming 3D reconstruction, camera motion, point tracking and object discovery for dynamic environments.",
+      "examples": "Track-On · WarpRF · 3D Gaussian Splatting"
+    },
+    {
+      "name": "World models and decision making",
+      "slug": "world-models",
+      "description": "Learning compact, structured representations of the world and predicting how it will evolve under different actions.",
+      "examples": "CarFormer · StretchBEV · ADAPT"
+    },
+    {
+      "name": "Reliable autonomy",
+      "slug": "reliability",
+      "description": "Recognizing uncertainty, anticipating failure, learning rewards and improving generalization beyond the training distribution.",
+      "examples": "PRE-ACT · RELACS · RbA · O1O"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PRE-ACT / PRE-ACT+",
+      "title": "Anticipating accidents from video",
+      "venue": "NeurIPS 2026 · preprint extension",
+      "topic": "reliability",
+      "description": "Progressive risk estimation captures how the evidence for an impending accident develops over time. PRE-ACT+ learns risk directly with continuous supervision.",
+      "image": "assets/projects/preact.webp",
+      "alt": "PRE-ACT qualitative accident-anticipation results and predicted risk curve",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2609.32811",
+        "PRE-ACT+": "https://arxiv.org/abs/2612.22654",
+        "Code": "https://github.com/giddyyupp/PRE-ACT"
+      },
+      "animation": "assets/projects/preact.gif"
+    },
+    {
+      "name": "Track-On",
+      "title": "Online point tracking with memory",
+      "venue": "ICLR 2025 · TPAMI 2026 · CVPR 2026",
+      "topic": "perception",
+      "description": "Tracking points over long videos as frames arrive, maintaining a memory of past observations and learning from reliable pseudo-labels in real videos.",
+      "image": "assets/projects/track-on.webp",
+      "alt": "Track-On tracking points across a video",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2501.18487",
+        "Track-On2": "https://arxiv.org/abs/2509.19115",
+        "Code": "https://github.com/gorkaydemir/track_on"
+      },
+      "animation": "assets/projects/track-on.gif"
+    },
+    {
+      "name": "WarpRF",
+      "title": "Uncertainty in radiance fields",
+      "venue": "WACV 2026",
+      "topic": "perception",
+      "description": "Quantifying reconstruction uncertainty without retraining by reasoning about multi-view consistency, with applications to active view selection.",
+      "image": "assets/projects/warprf.png",
+      "alt": "WarpRF active view selection and multi-view reconstruction",
+      "links": {
+        "Project": "https://kuis-ai.github.io/WarpRF/",
+        "Paper": "https://arxiv.org/abs/2506.22433",
+        "Code": "https://github.com/sadrasafa/WarpRF"
+      }
+    },
+    {
+      "name": "RELACS / COCA",
+      "title": "Learning driving rewards from counterfactuals",
+      "venue": "Preprint · 2026",
+      "topic": "reliability",
+      "description": "RELACS scores driving behavior from videos, trained using counterfactual rollouts generated in CARLA. COCA provides the data for learning and evaluating such behavior.",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2612.10382",
+        "Code": "https://github.com/eraycakar/relacs",
+        "Dataset": "https://huggingface.co/datasets/relacsdataset/COCA"
+      }
+    },
+    {
+      "name": "ETA",
+      "title": "Efficiency through thinking ahead",
+      "venue": "ICCV 2025",
+      "topic": "world-models",
+      "description": "A dual approach to self-driving that uses the strengths of large models while keeping the driving policy responsive and computationally efficient.",
+      "image": "assets/projects/eta.png",
+      "alt": "ETA framework showing the complementary driving systems",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2506.07725",
+        "Code": "https://github.com/OpenDriveLab/ETA"
+      }
+    },
+    {
+      "name": "CarFormer",
+      "title": "Object-centric representations for driving",
+      "venue": "ECCV 2024",
+      "topic": "world-models",
+      "description": "An autoregressive transformer operating on learned object-centric bird's-eye-view representations, for both driving and predicting future states.",
+      "image": "assets/projects/carformer.png",
+      "alt": "CarFormer object-centric BEV and slot attention architecture",
+      "links": {
+        "Project": "https://kuis-ai.github.io/CarFormer/",
+        "Paper": "https://arxiv.org/abs/2407.15843",
+        "Code": "https://github.com/Shamdan17/CarFormer"
+      }
+    },
+    {
+      "name": "O1O",
+      "title": "Identifying unknown objects",
+      "venue": "ACCV 2024",
+      "topic": "reliability",
+      "description": "Learning to group known semantic classes so that unusual objects can be detected as the odd one out.",
+      "image": "assets/projects/o1o.png",
+      "alt": "Feature-space clustering comparison for O1O unknown-object detection",
+      "links": {
+        "Project": "https://kuis-ai.github.io/O1O/",
+        "Paper": "https://arxiv.org/abs/2410.07514"
+      }
+    },
+    {
+      "name": "StretchBEV",
+      "title": "Stochastic prediction of future instances",
+      "venue": "ECCV 2022",
+      "topic": "world-models",
+      "description": "Modeling multiple plausible futures in bird's-eye view by learning stochastic temporal dynamics over extended prediction horizons.",
+      "image": "assets/projects/stretchbev.webp",
+      "alt": "StretchBEV qualitative future instance predictions",
+      "links": {
+        "Project": "https://kuis-ai.github.io/stretchbev/",
+        "Paper": "https://arxiv.org/abs/2203.13641"
+      },
+      "animation": "assets/projects/stretchbev.gif"
+    }
+  ],
+  "publications": [
+    {
+      "year": 2026,
+      "venue": "Preprint",
+      "title": "PRE-ACT+: Anticipating Accidents with Continuous Risk Supervision",
+      "authors": "Samet Hicsonmez, Eray Çakar, Nermin Samet, Fatma Güney",
+      "topic": "reliability",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2612.22654"
+      }
+    },
+    {
+      "year": 2026,
+      "venue": "Preprint",
+      "title": "Counterfactual Reward Learning for Autonomous Driving",
+      "authors": "Eray Çakar, Shadi Hamdan, Jiazhi Yang, Tianyu Li, Hongyang Li, Fatma Güney",
+      "topic": "reliability",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2612.10382",
+        "Code": "https://github.com/eraycakar/relacs",
+        "Dataset": "https://huggingface.co/datasets/relacsdataset/COCA"
+      }
+    },
+    {
+      "year": 2026,
+      "venue": "NeurIPS",
+      "title": "Progressive Risk Estimation for Accident Anticipation",
+      "authors": "Samet Hicsonmez, Eray Çakar, Nermin Samet, Fatma Güney",
+      "topic": "reliability",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2609.32811",
+        "Code": "https://github.com/giddyyupp/PRE-ACT"
+      }
+    },
+    {
+      "year": 2026,
+      "venue": "CVPR",
+      "title": "Real-World Point Tracking with Verifier-Guided Pseudo-Labeling",
+      "authors": "Görkay Aydemir, Fatma Güney, Weidi Xie",
+      "topic": "perception",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2603.12217",
+        "Code": "https://github.com/gorkaydemir/track_on"
+      }
+    },
+    {
+      "year": 2026,
+      "venue": "TPAMI",
+      "title": "Track-On2: Enhancing Online Point Tracking with Memory",
+      "authors": "Görkay Aydemir, Weidi Xie, Fatma Güney",
+      "topic": "perception",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2509.19115",
+        "Code": "https://github.com/gorkaydemir/track_on"
+      }
+    },
+    {
+      "year": 2026,
+      "venue": "WACV",
+      "title": "WarpRF: Multi-View Consistency for Training-Free Uncertainty Quantification and Applications in Radiance Fields",
+      "authors": "Sadra Safadoust, Fabio Tosi, Fatma Güney, Matteo Poggi",
+      "topic": "perception",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2506.22433",
+        "Project": "https://kuis-ai.github.io/WarpRF/",
+        "Code": "https://github.com/sadrasafa/WarpRF"
+      }
+    },
+    {
+      "year": 2026,
+      "venue": "TPAMI",
+      "title": "Test-Time Correction: An Online 3D Detection System via Visual Prompting",
+      "authors": "Hanxue Zhang, Zetong Yang, Yanan Sun, Li Chen, Fei Xia, Fatma Güney, Hongyang Li",
+      "topic": "perception",
+      "links": {
+        "Record": "https://dblp.org/rec/journals/pami/ZhangYSCXGL26"
+      }
+    },
+    {
+      "year": 2026,
+      "venue": "BMVC",
+      "title": "FlowIt: Global Matching via Hierarchical Transformers and Optimal Transport for Optical Flow",
+      "authors": "Sadra Safadoust, Fabio Tosi, Matteo Poggi, Fatma Güney",
+      "topic": "perception",
+      "links": {
+        "Code": "https://github.com/sadrasafa/FlowIt",
+        "Preprint": "https://arxiv.org/abs/2603.28759"
+      }
+    },
+    {
+      "year": 2025,
+      "venue": "ICCV",
+      "title": "ETA: Efficiency through Thinking Ahead, A Dual Approach to Self-Driving with Large Models",
+      "authors": "Shadi Hamdan, Chonghao Sima, Zetong Yang, Hongyang Li, Fatma Güney",
+      "topic": "world-models",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2506.07725",
+        "Code": "https://github.com/OpenDriveLab/ETA"
+      }
+    },
+    {
+      "year": 2025,
+      "venue": "ICLR",
+      "title": "Track-On: Transformer-based Online Point Tracking with Memory",
+      "authors": "Görkay Aydemir, Xiongyi Cai, Weidi Xie, Fatma Güney",
+      "topic": "perception",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2501.18487",
+        "Code": "https://github.com/gorkaydemir/track_on"
+      }
+    },
+    {
+      "year": 2025,
+      "venue": "IJCV",
+      "title": "A Likelihood Ratio-Based Approach to Segmenting Unknown Objects",
+      "authors": "Nazir Nayal, Youssef Shoeb, Fatma Güney",
+      "topic": "reliability",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2409.06424"
+      }
+    },
+    {
+      "year": 2025,
+      "venue": "Preprint",
+      "title": "Mapping like a Skeptic: Probabilistic BEV Projection for Online HD Mapping",
+      "authors": "Fatih Erdoğan, Merve Rabia Barın, Fatma Güney",
+      "topic": "perception",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2508.21689"
+      }
+    },
+    {
+      "year": 2025,
+      "venue": "ICIAP",
+      "title": "Zero-Shot Neural Architecture Search for Efficient Deep Stereo Matching",
+      "authors": "Alessio Mingozzi, Stefano Mattoccia, Matteo Poggi, Fatma Güney",
+      "topic": "perception",
+      "links": {
+        "Record": "https://dblp.org/rec/conf/iciap/MingozziMPG25"
+      }
+    },
+    {
+      "year": 2025,
+      "venue": "VISAPP",
+      "title": "Segment-Level Road Obstacle Detection Using Visual Foundation Model Priors and Likelihood Ratios",
+      "authors": "Youssef Shoeb, Nazir Nayal, Azarm Nowzad, Fatma Güney, Hanno Gottschalk",
+      "topic": "reliability",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2412.05707"
+      }
+    },
+    {
+      "year": 2025,
+      "venue": "J. Soft Computing and AI",
+      "title": "DepthP+P: Metric Accurate Monocular Depth Estimation using Planar and Parallax",
+      "authors": "Sadra Safadoust, Fatma Güney",
+      "topic": "perception",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2301.02092",
+        "DOI": "https://doi.org/10.55195/jscai.1748633"
+      }
+    },
+    {
+      "year": 2024,
+      "venue": "ECCV",
+      "title": "CarFormer: Self-Driving with Learned Object-Centric Representations",
+      "authors": "Shadi Hamdan, Fatma Güney",
+      "topic": "world-models",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2407.15843",
+        "Project": "https://kuis-ai.github.io/CarFormer/",
+        "Code": "https://github.com/Shamdan17/CarFormer"
+      }
+    },
+    {
+      "year": 2024,
+      "venue": "ACCV",
+      "title": "O1O: Grouping of Known Classes to Identify Unknown Objects as Odd-One-Out",
+      "authors": "Mısra Yavuz, Fatma Güney",
+      "topic": "reliability",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2410.07514",
+        "Project": "https://kuis-ai.github.io/O1O/"
+      }
+    },
+    {
+      "year": 2024,
+      "venue": "BMVC",
+      "title": "Self-Evolving Depth-Supervised 3D Gaussian Splatting from Rendered Stereo Pairs",
+      "authors": "Sadra Safadoust, Fabio Tosi, Fatma Güney, Matteo Poggi",
+      "topic": "perception",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2409.07456",
+        "Code": "https://github.com/sadrasafa/StereoGS"
+      }
+    },
+    {
+      "year": 2024,
+      "venue": "WACV",
+      "title": "Have We Ever Encountered This Before? Retrieving Out-of-Distribution Road Obstacles from Driving Scenes",
+      "authors": "Youssef Shoeb, Robin Chan, Gesina Schwalbe, Azarm Nowzad, Fatma Güney, Hanno Gottschalk",
+      "topic": "reliability",
+      "links": {
+        "Record": "https://dblp.org/rec/conf/wacv/ShoebCSNGG24"
+      }
+    },
+    {
+      "year": 2024,
+      "venue": "Preprint",
+      "title": "Robust Bird's Eye View Segmentation by Adapting DINOv2",
+      "authors": "Merve Rabia Barın, Görkay Aydemir, Fatma Güney",
+      "topic": "perception",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2409.10228"
+      }
+    },
+    {
+      "year": 2023,
+      "venue": "ICCV",
+      "title": "RbA: Segmenting Unknown Regions Rejected by All",
+      "authors": "Nazir Nayal, Mısra Yavuz, João F. Henriques, Fatma Güney",
+      "topic": "reliability",
+      "links": {
+        "Record": "https://dblp.org/rec/conf/iccv/NayalYHG23"
+      }
+    },
+    {
+      "year": 2023,
+      "venue": "ICCV",
+      "title": "Multi-Object Discovery by Low-Dimensional Object Motion",
+      "authors": "Sadra Safadoust, Fatma Güney",
+      "topic": "perception",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2307.08027",
+        "Code": "https://github.com/sadrasafa/multi-object-segmentation"
+      }
+    },
+    {
+      "year": 2023,
+      "venue": "ICCV",
+      "title": "ADAPT: Efficient Multi-Agent Trajectory Prediction with Adaptation",
+      "authors": "Görkay Aydemir, Adil Kaan Akan, Fatma Güney",
+      "topic": "world-models",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2307.14187"
+      }
+    },
+    {
+      "year": 2023,
+      "venue": "NeurIPS",
+      "title": "Self-supervised Object-Centric Learning for Videos",
+      "authors": "Görkay Aydemir, Weidi Xie, Fatma Güney",
+      "topic": "perception",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2310.06907"
+      }
+    },
+    {
+      "year": 2022,
+      "venue": "ECCV",
+      "title": "StretchBEV: Stretching Future Instance Prediction Spatially and Temporally",
+      "authors": "Adil Kaan Akan, Fatma Güney",
+      "topic": "world-models",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2203.13641",
+        "Project": "https://kuis-ai.github.io/stretchbev/"
+      }
+    },
+    {
+      "year": 2021,
+      "venue": "ICCV",
+      "title": "SLAMP: Stochastic Latent Appearance and Motion Prediction",
+      "authors": "Adil Kaan Akan, Erkut Erdem, Aykut Erdem, Fatma Güney",
+      "topic": "world-models",
+      "links": {
+        "Paper": "https://arxiv.org/abs/2108.02760"
+      }
+    }
+  ],
+  "people": [
+    {
+      "name": "Fatma Güney",
+      "role": "Principal Investigator · Assistant Professor",
+      "focus": "Computer vision, autonomous driving and robotics",
+      "bio": "Fatma is an Assistant Professor in Computer Engineering at Koç University. She was previously a postdoctoral researcher at the Visual Geometry Group (VGG), University of Oxford, and completed her PhD at the Max Planck Institute for Intelligent Systems under the supervision of Andreas Geiger. She is an ERC Starting Grant recipient.",
+      "links": {
+        "Scholar": "https://scholar.google.com/citations?user=g3UitywAAAAJ&hl=en",
+        "DBLP": "https://dblp.org/pid/27/11433.html",
+        "Email": "mailto:fguney@ku.edu.tr"
+      }
+    },
+    {
+      "name": "Sertaç Derya",
+      "role": "Group member",
+      "links": {}
+    },
+    {
+      "name": "Eren Gökmenler",
+      "role": "MSc student",
+      "links": {
+        "LinkedIn": "https://tr.linkedin.com/in/eren-gokmenler-060a092b5"
+      }
+    },
+    {
+      "name": "Eray Çakar",
+      "role": "Graduate researcher",
+      "focus": "Autonomous driving · reward learning",
+      "links": {
+        "GitHub": "https://github.com/eraycakar"
+      }
+    },
+    {
+      "name": "Sadra Safadoust",
+      "role": "PhD student",
+      "focus": "3D vision · optical flow · object discovery",
+      "links": {
+        "Website": "https://sadrasafa.github.io/",
+        "Scholar": "https://scholar.google.com/citations?user=qcr-r1cAAAAJ&hl=en"
+      }
+    },
+    {
+      "name": "Bora Dursun",
+      "role": "PhD student",
+      "focus": "Streaming multi-view 3D reconstruction",
+      "links": {}
+    },
+    {
+      "name": "Melih Okşak",
+      "role": "Group member",
+      "links": {
+        "LinkedIn": "https://tr.linkedin.com/in/melihok%C5%9Fak"
+      }
+    },
+    {
+      "name": "Oğuzhan Genç",
+      "role": "MSc student",
+      "links": {
+        "LinkedIn": "https://tr.linkedin.com/in/oguzhangnc"
+      }
+    },
+    {
+      "name": "Pouya Shamshiri",
+      "role": "Group member",
+      "links": {}
+    },
+    {
+      "name": "Ahmet Mert Yazıcı",
+      "role": "Group member",
+      "links": {}
+    }
+  ],
+  "alumni": [
+    "Nazir Nayal",
+    "Mısra Yavuz",
+    "Çağan Selim Çoban",
+    "Adil Kaan Akan",
+    "Taher Anjary",
+    "Volkan Aydingül",
+    "Ege Onat Özsüer"
+  ],
+  "news": [
+    {
+      "date": "Dec 2026",
+      "title": "PRE-ACT+ is out",
+      "description": "We simplify accident anticipation to continuous risk regression and study cross-dataset generalization.",
+      "link": "https://arxiv.org/abs/2612.22654"
+    },
+    {
+      "date": "Dec 2026",
+      "title": "RELACS and the COCA dataset",
+      "description": "New work on counterfactual reward learning for autonomous driving, with an open synthetic driving dataset.",
+      "link": "https://arxiv.org/abs/2612.10382"
+    },
+    {
+      "date": "Dec 2026",
+      "title": "PRE-ACT at NeurIPS 2026",
+      "description": "Our progressive risk estimation framework for accident anticipation was presented at NeurIPS.",
+      "link": "https://arxiv.org/abs/2609.32811"
+    },
+    {
+      "date": "2026",
+      "title": "Real-world point tracking at CVPR 2026",
+      "description": "Verifier-guided pseudo-labeling enables learning from real-world videos for point tracking.",
+      "link": "https://arxiv.org/abs/2603.12217"
+    },
+    {
+      "date": "2026",
+      "title": "Track-On2 in TPAMI",
+      "description": "Our extended study of memory for online point tracking is published in IEEE TPAMI.",
+      "link": "https://arxiv.org/abs/2509.19115"
+    },
+    {
+      "date": "2026",
+      "title": "WarpRF at WACV 2026",
+      "description": "Training-free uncertainty estimation in radiance fields through multi-view consistency.",
+      "link": "https://kuis-ai.github.io/WarpRF/"
+    },
+    {
+      "date": "2025",
+      "title": "ETA at ICCV 2025",
+      "description": "A collaboration with OpenDriveLab on efficient end-to-end driving with large models.",
+      "link": "https://github.com/OpenDriveLab/ETA"
+    },
+    {
+      "date": "2025",
+      "title": "Track-On at ICLR 2025",
+      "description": "Our transformer-based online point tracker with memory was presented at ICLR.",
+      "link": "https://github.com/gorkaydemir/track_on"
+    },
+    {
+      "date": "2024",
+      "title": "CarFormer at ECCV 2024",
+      "description": "Learned object-centric representations for self-driving and world modeling.",
+      "link": "https://kuis-ai.github.io/CarFormer/"
+    },
+    {
+      "date": "2023",
+      "title": "ERC Starting Grant: ENSURE",
+      "description": "Five-year project on enabling self-driving in uncertain real environments.",
+      "link": "https://ufukavrupa.org.tr/en/success-stories/fatma-guney-i-erc-2023-starting-grant-i-ensure-i-enabling-self-driving-uncertain"
+    }
+  ]
+}
