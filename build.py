@@ -16,11 +16,11 @@ def links(items):
 def button(url,label,secondary=False):
     return f'<a class="button{" secondary" if secondary else ""}" href="{E(url)}">{E(label)} <span class="arrow" aria-hidden="true">↗</span></a>'
 def brand():
-    return '<a href="index.html" class="brand" aria-label="Autonomous Vision Group home"><span class="brand-mark" aria-hidden="true">AVG</span><span class="brand-text">Autonomous Vision Group<small>Koç University · KUIS AI</small></span></a>'
+    return '<a href="index.html" class="brand" aria-label="Autonomous Vision Group home"><img class="brand-mark" src="assets/brand/avg-logo.jpg" alt="" width="52" height="52"><span class="brand-text">Autonomous Vision Group<small>Koç University · KUIS AI</small></span></a>'
 def base(file,title,desc,body):
     n=''.join(f'<a href="{p}"'+(' class="nav-join"' if p=='join.html' else '')+(' aria-current="page"' if p==file else '')+f'>{name}</a>' for p,name in nav)
     return f'''<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{E(desc)}"><meta name="theme-color" content="#102e31"><title>{E(title)} | Autonomous Vision Group</title><link rel="stylesheet" href="assets/style.css"><link rel="icon" href="assets/favicon.png" type="image/png"><script defer src="assets/app.js"></script></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{E(desc)}"><meta name="theme-color" content="#102e31"><title>{E(title)} | Autonomous Vision Group</title><link rel="stylesheet" href="assets/style.css"><link rel="icon" href="assets/brand/avg-logo.jpg" type="image/jpeg"><script defer src="assets/app.js"></script></head>
 <body><a class="skip" href="#content">Skip to content</a><header class="site-header"><div class="container header-inner">{brand()}<button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false">Menu</button><nav class="nav" id="main-nav" aria-label="Main navigation">{n}</nav></div></header>
 <main id="content">{body}</main>
 <footer class="site-footer"><div class="container"><div class="footer-grid"><div><p class="footer-name">{E(lab['name'])}</p><p class="footer-location">Department of Computer Engineering · KUIS AI Center<br>Koç University, Istanbul, Türkiye<br>{link('mailto:'+lab['email'],lab['email'])}</p></div><div class="footer-links">{link(lab['scholar'],'Google Scholar')}{link(lab['dblp'],'DBLP')}{link(lab['github'],'KUIS-AI GitHub')}{link(lab['instagram'],'Instagram')}{link(lab['x'],'X')}{link(lab['university'],'Koç University')}</div></div><div class="footer-bottom">© Autonomous Vision Group</div></div></footer>
@@ -50,11 +50,23 @@ def news(n):
     return f'<article class="news-item"><time>{E(n["date"])}</time><div><h3><a href="{E(n["link"])}">{E(n["title"])}<span class="external" aria-hidden="true">↗</span></a></h3><p>{E(n["description"])}</p></div></article>'
 def grant():
     return '''<div class="grant"><div><p class="grant-kicker">ERC Starting Grant · 2023–2028</p><h2>ENSURE</h2><p>ENabling Self-Driving in Uncertain Real Environments. We study how autonomous systems can reason about uncertainty, anticipate consequences and drive more safely in complex situations.</p></div><a href="https://ufukavrupa.org.tr/en/success-stories/fatma-guney-i-erc-2023-starting-grant-i-ensure-i-enabling-self-driving-uncertain">About the project ↗</a></div>'''
+def event_card(event):
+    return f'<a class="event-card" href="{E(event["url"])}"><img src="{E(event["image"])}" alt="{E(event["title"])}" loading="lazy"><span class="event-caption"><strong>{E(event["title"])}</strong><span>{E(event["date"])}</span></span></a>'
+def life_home():
+    event=data['events'][0]
+    return f'<section class="section">{sectionhead("Life at AVG","Research, conferences and time together.","people.html#life","Photo gallery")}<div class="life-feature">{event_card(event)}<div class="life-copy"><h3>Research is a team effort.</h3><p>Meet the people behind the work and see what we are up to beyond the lab.</p><div class="button-row">{button("people.html","Meet the team")}{button(lab["instagram"],"Instagram",True)}</div></div></div></section>'
+def life_gallery():
+    return f'<section class="life-gallery" id="life">{sectionhead("Life at AVG",url=lab["instagram"],label="Instagram")}<div class="event-grid">{"".join(event_card(e) for e in data["events"])}</div></section>'
+def alumnus(a):
+    name=link(a["website"],a["name"]) if a.get("website") else E(a["name"])
+    position=f'<span class="alumni-position">{E(a["role"])} · {E(a["institution"])}</span>' if a.get("role") else ''
+    return f'<li><strong>{name}</strong>{position}</li>'
 hero_visual='''<div class="hero-visual" aria-label="Selected research demonstrations"><a class="hero-tile main" href="research.html#track-on"><img src="assets/projects/track-on.webp" alt="Track-On point trajectories overlaid on a mountain biker"><div class="tile-label"><strong>Track-On</strong><span>Online point tracking</span></div></a><a class="hero-tile recon" href="research.html#warprf"><img src="assets/projects/warprf-truck.jpg" alt="A 3D reconstruction of a vehicle from WarpRF"><div class="tile-label"><strong>WarpRF</strong><span>3D reconstruction</span></div></a><a class="hero-tile" href="research.html#pre-act"><img src="assets/projects/preact.webp" alt="A driving scene and risk curve from PRE-ACT"><div class="tile-label"><strong>PRE-ACT</strong><span>Risk anticipation</span></div></a></div>'''
 home=f'''<div class="container"><section class="hero"><div class="hero-grid"><div><p class="eyebrow">Koç University · KUIS AI Center</p><h1>Autonomous <br>Vision Group</h1><p class="intro">We develop computer vision and machine learning methods that help autonomous systems perceive, predict and act in dynamic, uncertain environments.</p><div class="button-row">{button("research.html","Explore our research")}{button("join.html","Join the group",True)}</div></div>{hero_visual}</div></section>
 <div class="affiliation-bar"><strong>Led by Prof. Fatma Güney</strong><span class="aff-divider" aria-hidden="true"></span><span>Computer Engineering, Koç University</span><span class="aff-divider" aria-hidden="true"></span><a href="people.html">Meet the team →</a></div>
 <section class="section">{sectionhead("Our research", "From visual understanding to reliable autonomous behavior.")}<div class="topic-grid">{''.join(topic(t) for t in data['topics'])}</div></section>
 <section class="section">{sectionhead("Selected work","Recent research and open-source projects.","research.html","All projects")}<div class="project-grid">{''.join(project(p) for p in [data['projects'][0],data['projects'][1],data['projects'][2]])}</div></section>
+{life_home()}
 <section class="section">{sectionhead("Latest news",url="news.html",label="All news")}<div class="news-list">{''.join(news(n) for n in data['news'][:5])}</div></section>
 <section class="section">{grant()}</section></div>'''
 save('index.html','Home','Autonomous Vision Group at Koç University: computer vision and machine learning for autonomous driving, robotics, 3D perception and reliability.',home)
@@ -62,7 +74,9 @@ research=f'''<div class="container">{intro("Research","We build vision and learn
 save('research.html','Research','Research directions and projects from the Autonomous Vision Group.',research)
 def paper(p):
     authors=E(p['authors']).replace('Fatma Güney','<strong>Fatma Güney</strong>')
-    return f'<article class="paper" data-year="{p["year"]}" data-topic="{E(p["topic"])}"><div class="paper-venue">{E(p["venue"])}</div><div><h3>{E(p["title"])}</h3><p class="authors">{authors}</p>{links(p["links"])}</div></article>'
+    href=next(iter(p["links"].values()))
+    thumb=f'<a class="paper-thumb" href="{E(href)}" aria-label="View {E(p["title"])}"><img src="{E(p["thumbnail"])}" alt="Research figure or demonstration from {E(p["title"])}" loading="lazy"></a>' if p.get("thumbnail") else ''
+    return f'<article class="paper" data-year="{p["year"]}" data-topic="{E(p["topic"])}">{thumb}<div class="paper-detail"><div class="paper-venue">{E(p["venue"])}</div><h3>{E(p["title"])}</h3><p class="authors">{authors}</p>{links(p["links"])}</div></article>'
 years=sorted({p['year'] for p in data["publications"]},reverse=True)
 year_options=''.join(f'<option value="{y}">{y}</option>' for y in years)
 topic_options=''.join(f'<option value="{E(t["slug"])}">{E(t["name"])}</option>' for t in data["topics"])
@@ -77,7 +91,7 @@ pi=data["people"][0]
 def person(p):
     f=p.get('focus','')
     return f'<article class="person">{avatar(p)}<div><h3>{E(p["name"])}</h3><p class="person-role">{E(p["role"])}</p>'+ (f'<p class="focus">{E(f)}</p>' if f else '')+links(p.get("links",{}))+'</div></article>'
-people=f'''<div class="container">{intro("People","Our group brings together researchers with interests in perception, learning, autonomous driving and robotics.")}<div class="page-body"><article class="people-pi">{avatar(pi)}<div><h2>{E(pi["name"])}</h2><p class="person-role">{E(pi["role"])}</p><p class="bio">{E(pi["bio"])}</p>{links(pi["links"])}</div></article><h2 class="subheading">Group members</h2><div class="people-grid">{''.join(person(p) for p in data["people"][1:])}</div><h2 class="subheading">Alumni</h2><ul class="alumni-list">{''.join(f'<li>{E(n)}</li>' for n in data["alumni"])}</ul><div class="button-row" style="margin-top:35px">{button("join.html","Join us")}</div></div></div>'''
+people=f'''<div class="container">{intro("People","Our group brings together researchers with interests in perception, learning, autonomous driving and robotics.")}<div class="page-body"><article class="people-pi">{avatar(pi)}<div><h2>{E(pi["name"])}</h2><p class="person-role">{E(pi["role"])}</p><p class="bio">{E(pi["bio"])}</p>{links(pi["links"])}</div></article><h2 class="subheading">Group members</h2><div class="people-grid">{''.join(person(p) for p in data["people"][1:])}</div><h2 class="subheading">Alumni</h2><ul class="alumni-list">{''.join(alumnus(n) for n in data["alumni"])}</ul>{life_gallery()}<div class="button-row" style="margin-top:35px">{button("join.html","Join us")}</div></div></div>'''
 save('people.html','People','Meet the principal investigator, students, group members and alumni.',people)
 news_page=f'''<div class="container">{intro("News","Updates from the Autonomous Vision Group: papers, releases, grants and research milestones.")}<div class="page-body"><div class="news-list">{''.join(news(n) for n in data["news"])}</div></div></div>'''
 save('news.html','News','Announcements and milestones from the Autonomous Vision Group.',news_page)

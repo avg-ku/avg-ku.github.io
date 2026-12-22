@@ -11,7 +11,8 @@
     "x": "https://x.com/ftm_guney",
     "university": "https://www.ku.edu.tr/",
     "ai_center": "https://ai.ku.edu.tr/",
-    "github": "https://github.com/KUIS-AI"
+    "github": "https://github.com/KUIS-AI",
+    "logo": "assets/brand/avg-logo.jpg"
   },
   "topics": [
     {
@@ -43,8 +44,10 @@
       "image": "assets/projects/preact.webp",
       "alt": "PRE-ACT qualitative accident-anticipation results and predicted risk curve",
       "links": {
+        "Project": "https://valeoai.github.io/publications/pre_act/",
         "Paper": "https://arxiv.org/abs/2609.32811",
-        "PRE-ACT+": "https://arxiv.org/abs/2612.22654",
+        "PRE-ACT+ paper": "https://arxiv.org/abs/2612.22654",
+        "PRE-ACT+ code": "https://github.com/giddyyupp/PRE-ACT-plus",
         "Code": "https://github.com/giddyyupp/PRE-ACT"
       },
       "animation": "assets/projects/preact.gif"
@@ -58,8 +61,10 @@
       "image": "assets/projects/track-on.webp",
       "alt": "Track-On tracking points across a video",
       "links": {
+        "Track-On": "https://kuis-ai.github.io/track_on/",
+        "Track-On2": "https://kuis-ai.github.io/track_on2/",
+        "Track-On-R": "https://kuis-ai.github.io/track_on_r/",
         "Paper": "https://arxiv.org/abs/2501.18487",
-        "Track-On2": "https://arxiv.org/abs/2509.19115",
         "Code": "https://github.com/gorkaydemir/track_on"
       },
       "animation": "assets/projects/track-on.gif"
@@ -85,10 +90,12 @@
       "topic": "reliability",
       "description": "RELACS scores driving behavior from videos, trained using counterfactual rollouts generated in CARLA. COCA provides the data for learning and evaluating such behavior.",
       "links": {
+        "Project / code": "https://github.com/eraycakar/relacs",
         "Paper": "https://arxiv.org/abs/2612.10382",
-        "Code": "https://github.com/eraycakar/relacs",
         "Dataset": "https://huggingface.co/datasets/relacsdataset/COCA"
-      }
+      },
+      "image": "assets/publications/paper-1.webp",
+      "alt": "RELACS counterfactual reward comparison from Figure 1 of the paper"
     },
     {
       "name": "ETA",
@@ -99,8 +106,8 @@
       "image": "assets/projects/eta.png",
       "alt": "ETA framework showing the complementary driving systems",
       "links": {
-        "Paper": "https://arxiv.org/abs/2506.07725",
-        "Code": "https://github.com/OpenDriveLab/ETA"
+        "Project / code": "https://github.com/OpenDriveLab/ETA",
+        "Paper": "https://arxiv.org/abs/2506.07725"
       }
     },
     {
@@ -153,8 +160,11 @@
       "authors": "Samet Hicsonmez, Eray Çakar, Nermin Samet, Fatma Güney",
       "topic": "reliability",
       "links": {
+        "Project / code": "https://github.com/giddyyupp/PRE-ACT-plus",
         "Paper": "https://arxiv.org/abs/2612.22654"
-      }
+      },
+      "thumbnail": "assets/publications/paper-0.webp",
+      "thumbnail_source": "https://github.com/giddyyupp/PRE-ACT-plus/raw/master/docs/teaser.png"
     },
     {
       "year": 2026,
@@ -163,10 +173,12 @@
       "authors": "Eray Çakar, Shadi Hamdan, Jiazhi Yang, Tianyu Li, Hongyang Li, Fatma Güney",
       "topic": "reliability",
       "links": {
+        "Project / code": "https://github.com/eraycakar/relacs",
         "Paper": "https://arxiv.org/abs/2612.10382",
-        "Code": "https://github.com/eraycakar/relacs",
         "Dataset": "https://huggingface.co/datasets/relacsdataset/COCA"
-      }
+      },
+      "thumbnail": "assets/publications/paper-1.webp",
+      "thumbnail_source": "https://arxiv.org/pdf/2612.10382"
     },
     {
       "year": 2026,
@@ -175,9 +187,12 @@
       "authors": "Samet Hicsonmez, Eray Çakar, Nermin Samet, Fatma Güney",
       "topic": "reliability",
       "links": {
+        "Project": "https://valeoai.github.io/publications/pre_act/",
         "Paper": "https://arxiv.org/abs/2609.32811",
         "Code": "https://github.com/giddyyupp/PRE-ACT"
-      }
+      },
+      "thumbnail": "assets/projects/preact.webp",
+      "thumbnail_source": "https://github.com/giddyyupp/PRE-ACT/raw/master/docs/preact.gif"
     },
     {
       "year": 2026,
@@ -186,9 +201,12 @@
       "authors": "Görkay Aydemir, Fatma Güney, Weidi Xie",
       "topic": "perception",
       "links": {
+        "Project": "https://kuis-ai.github.io/track_on_r/",
         "Paper": "https://arxiv.org/abs/2603.12217",
         "Code": "https://github.com/gorkaydemir/track_on"
-      }
+      },
+      "thumbnail": "assets/publications/paper-3.webp",
+      "thumbnail_source": "https://kuis-ai.github.io/track_on_r/resources/verifier_pipeline.png"
     },
     {
       "year": 2026,
@@ -197,9 +215,12 @@
       "authors": "Görkay Aydemir, Weidi Xie, Fatma Güney",
       "topic": "perception",
       "links": {
+        "Project": "https://kuis-ai.github.io/track_on2/",
         "Paper": "https://arxiv.org/abs/2509.19115",
         "Code": "https://github.com/gorkaydemir/track_on"
-      }
+      },
+      "thumbnail": "assets/publications/paper-4.webp",
+      "thumbnail_source": "https://kuis-ai.github.io/track_on2/resources/method_overview.png"
     },
     {
       "year": 2026,
@@ -208,10 +229,12 @@
       "authors": "Sadra Safadoust, Fabio Tosi, Fatma Güney, Matteo Poggi",
       "topic": "perception",
       "links": {
-        "Paper": "https://arxiv.org/abs/2506.22433",
         "Project": "https://kuis-ai.github.io/WarpRF/",
+        "Paper": "https://arxiv.org/abs/2506.22433",
         "Code": "https://github.com/sadrasafa/WarpRF"
-      }
+      },
+      "thumbnail": "assets/projects/warprf.png",
+      "thumbnail_source": "https://kuis-ai.github.io/WarpRF/static/images/teaser.png"
     },
     {
       "year": 2026,
@@ -220,8 +243,11 @@
       "authors": "Hanxue Zhang, Zetong Yang, Yanan Sun, Li Chen, Fei Xia, Fatma Güney, Hongyang Li",
       "topic": "perception",
       "links": {
-        "Record": "https://dblp.org/rec/journals/pami/ZhangYSCXGL26"
-      }
+        "Record": "https://dblp.org/rec/journals/pami/ZhangYSCXGL26",
+        "Paper": "https://arxiv.org/abs/2412.07768"
+      },
+      "thumbnail": "assets/publications/paper-6.webp",
+      "thumbnail_source": "https://arxiv.org/pdf/2412.07768"
     },
     {
       "year": 2026,
@@ -230,9 +256,12 @@
       "authors": "Sadra Safadoust, Fabio Tosi, Matteo Poggi, Fatma Güney",
       "topic": "perception",
       "links": {
+        "Project": "https://kuis-ai.github.io/FlowIt/",
         "Code": "https://github.com/sadrasafa/FlowIt",
         "Preprint": "https://arxiv.org/abs/2603.28759"
-      }
+      },
+      "thumbnail": "assets/publications/paper-7.webp",
+      "thumbnail_source": "https://kuis-ai.github.io/FlowIt/static/images/teaser.png"
     },
     {
       "year": 2025,
@@ -241,9 +270,11 @@
       "authors": "Shadi Hamdan, Chonghao Sima, Zetong Yang, Hongyang Li, Fatma Güney",
       "topic": "world-models",
       "links": {
-        "Paper": "https://arxiv.org/abs/2506.07725",
-        "Code": "https://github.com/OpenDriveLab/ETA"
-      }
+        "Project / code": "https://github.com/OpenDriveLab/ETA",
+        "Paper": "https://arxiv.org/abs/2506.07725"
+      },
+      "thumbnail": "assets/projects/eta.png",
+      "thumbnail_source": "https://github.com/OpenDriveLab/ETA/raw/main/assets/overview.png"
     },
     {
       "year": 2025,
@@ -252,9 +283,12 @@
       "authors": "Görkay Aydemir, Xiongyi Cai, Weidi Xie, Fatma Güney",
       "topic": "perception",
       "links": {
+        "Project": "https://kuis-ai.github.io/track_on/",
         "Paper": "https://arxiv.org/abs/2501.18487",
         "Code": "https://github.com/gorkaydemir/track_on"
-      }
+      },
+      "thumbnail": "assets/projects/track-on.webp",
+      "thumbnail_source": "https://github.com/gorkaydemir/track_on/raw/main/media/demo_output.gif"
     },
     {
       "year": 2025,
@@ -263,18 +297,24 @@
       "authors": "Nazir Nayal, Youssef Shoeb, Fatma Güney",
       "topic": "reliability",
       "links": {
+        "Project / code": "https://github.com/NazirNayal8/UEM-likelihood-ratio",
         "Paper": "https://arxiv.org/abs/2409.06424"
-      }
+      },
+      "thumbnail": "assets/publications/paper-10.webp",
+      "thumbnail_source": "https://github.com/NazirNayal8/UEM-likelihood-ratio/raw/main/assets/overview.png"
     },
     {
       "year": 2025,
-      "venue": "Preprint",
+      "venue": "BMVC 2025",
       "title": "Mapping like a Skeptic: Probabilistic BEV Projection for Online HD Mapping",
       "authors": "Fatih Erdoğan, Merve Rabia Barın, Fatma Güney",
       "topic": "perception",
       "links": {
+        "Project / code": "https://github.com/Fatih-Erdogan/mapping-like-skeptic",
         "Paper": "https://arxiv.org/abs/2508.21689"
-      }
+      },
+      "thumbnail": "assets/publications/paper-11.webp",
+      "thumbnail_source": "https://github.com/Fatih-Erdogan/mapping-like-skeptic/raw/main/figure/probabilistic_projection.png"
     },
     {
       "year": 2025,
@@ -283,8 +323,11 @@
       "authors": "Alessio Mingozzi, Stefano Mattoccia, Matteo Poggi, Fatma Güney",
       "topic": "perception",
       "links": {
+        "Project / code": "https://github.com/amingozz/RAFT-StereoZero",
         "Record": "https://dblp.org/rec/conf/iciap/MingozziMPG25"
-      }
+      },
+      "thumbnail": "assets/publications/paper-12.webp",
+      "thumbnail_source": "https://github.com/amingozz/RAFT-StereoZero/raw/main/Qual.png"
     },
     {
       "year": 2025,
@@ -293,8 +336,11 @@
       "authors": "Youssef Shoeb, Nazir Nayal, Azarm Nowzad, Fatma Güney, Hanno Gottschalk",
       "topic": "reliability",
       "links": {
+        "Author page": "https://youssefshoeb.github.io/publication/shoeb_visapp25",
         "Paper": "https://arxiv.org/abs/2412.05707"
-      }
+      },
+      "thumbnail": "assets/publications/paper-13.webp",
+      "thumbnail_source": "https://arxiv.org/pdf/2412.05707"
     },
     {
       "year": 2025,
@@ -305,7 +351,9 @@
       "links": {
         "Paper": "https://arxiv.org/abs/2301.02092",
         "DOI": "https://doi.org/10.55195/jscai.1748633"
-      }
+      },
+      "thumbnail": "assets/publications/paper-14.webp",
+      "thumbnail_source": "https://arxiv.org/pdf/2301.02092"
     },
     {
       "year": 2024,
@@ -314,10 +362,12 @@
       "authors": "Shadi Hamdan, Fatma Güney",
       "topic": "world-models",
       "links": {
-        "Paper": "https://arxiv.org/abs/2407.15843",
         "Project": "https://kuis-ai.github.io/CarFormer/",
+        "Paper": "https://arxiv.org/abs/2407.15843",
         "Code": "https://github.com/Shamdan17/CarFormer"
-      }
+      },
+      "thumbnail": "assets/projects/carformer.png",
+      "thumbnail_source": "https://kuis-ai.github.io/CarFormer/resources/carformer-overview.png"
     },
     {
       "year": 2024,
@@ -326,9 +376,11 @@
       "authors": "Mısra Yavuz, Fatma Güney",
       "topic": "reliability",
       "links": {
-        "Paper": "https://arxiv.org/abs/2410.07514",
-        "Project": "https://kuis-ai.github.io/O1O/"
-      }
+        "Project": "https://kuis-ai.github.io/O1O/",
+        "Paper": "https://arxiv.org/abs/2410.07514"
+      },
+      "thumbnail": "assets/projects/o1o.png",
+      "thumbnail_source": "https://kuis-ai.github.io/O1O/static/images/teaser.png"
     },
     {
       "year": 2024,
@@ -337,9 +389,12 @@
       "authors": "Sadra Safadoust, Fabio Tosi, Fatma Güney, Matteo Poggi",
       "topic": "perception",
       "links": {
+        "Project": "https://kuis-ai.github.io/StereoGS/",
         "Paper": "https://arxiv.org/abs/2409.07456",
         "Code": "https://github.com/sadrasafa/StereoGS"
-      }
+      },
+      "thumbnail": "assets/publications/paper-17.webp",
+      "thumbnail_source": "https://kuis-ai.github.io/StereoGS/static/images/teaser.png"
     },
     {
       "year": 2024,
@@ -348,8 +403,12 @@
       "authors": "Youssef Shoeb, Robin Chan, Gesina Schwalbe, Azarm Nowzad, Fatma Güney, Hanno Gottschalk",
       "topic": "reliability",
       "links": {
-        "Record": "https://dblp.org/rec/conf/wacv/ShoebCSNGG24"
-      }
+        "Author page": "https://youssefshoeb.github.io/publication/shoeb_wacv24",
+        "Record": "https://dblp.org/rec/conf/wacv/ShoebCSNGG24",
+        "Paper": "https://arxiv.org/abs/2309.04302"
+      },
+      "thumbnail": "assets/publications/paper-18.webp",
+      "thumbnail_source": "https://arxiv.org/pdf/2309.04302"
     },
     {
       "year": 2024,
@@ -358,8 +417,11 @@
       "authors": "Merve Rabia Barın, Görkay Aydemir, Fatma Güney",
       "topic": "perception",
       "links": {
+        "Project / code": "https://github.com/mrabiabrn/robustbev",
         "Paper": "https://arxiv.org/abs/2409.10228"
-      }
+      },
+      "thumbnail": "assets/publications/paper-19.webp",
+      "thumbnail_source": "https://github.com/mrabiabrn/robustbev/raw/main/figures/methodology.png"
     },
     {
       "year": 2023,
@@ -368,8 +430,13 @@
       "authors": "Nazir Nayal, Mısra Yavuz, João F. Henriques, Fatma Güney",
       "topic": "reliability",
       "links": {
-        "Record": "https://dblp.org/rec/conf/iccv/NayalYHG23"
-      }
+        "Project": "https://kuis-ai.github.io/RbA/",
+        "Record": "https://dblp.org/rec/conf/iccv/NayalYHG23",
+        "Paper": "https://arxiv.org/abs/2211.14293",
+        "Code": "https://github.com/NazirNayal8/RbA"
+      },
+      "thumbnail": "assets/publications/paper-20.webp",
+      "thumbnail_source": "https://kuis-ai.github.io/RbA/static/images/overview.jpg"
     },
     {
       "year": 2023,
@@ -378,9 +445,12 @@
       "authors": "Sadra Safadoust, Fatma Güney",
       "topic": "perception",
       "links": {
+        "Project": "https://kuis-ai.github.io/multi-object-segmentation/",
         "Paper": "https://arxiv.org/abs/2307.08027",
         "Code": "https://github.com/sadrasafa/multi-object-segmentation"
-      }
+      },
+      "thumbnail": "assets/publications/paper-21.webp",
+      "thumbnail_source": "https://kuis-ai.github.io/multi-object-segmentation/images/method.png"
     },
     {
       "year": 2023,
@@ -389,8 +459,12 @@
       "authors": "Görkay Aydemir, Adil Kaan Akan, Fatma Güney",
       "topic": "world-models",
       "links": {
-        "Paper": "https://arxiv.org/abs/2307.14187"
-      }
+        "Project": "https://kuis-ai.github.io/adapt/",
+        "Paper": "https://arxiv.org/abs/2307.14187",
+        "Code": "https://github.com/gorkaydemir/ADAPT"
+      },
+      "thumbnail": "assets/publications/paper-22.webp",
+      "thumbnail_source": "https://kuis-ai.github.io/adapt/resources/pipeline.png"
     },
     {
       "year": 2023,
@@ -399,8 +473,11 @@
       "authors": "Görkay Aydemir, Weidi Xie, Fatma Güney",
       "topic": "perception",
       "links": {
+        "Project": "https://kuis-ai.github.io/solv/",
         "Paper": "https://arxiv.org/abs/2310.06907"
-      }
+      },
+      "thumbnail": "assets/publications/paper-23.webp",
+      "thumbnail_source": "https://kuis-ai.github.io/solv/resources/pipeline.png"
     },
     {
       "year": 2022,
@@ -409,9 +486,11 @@
       "authors": "Adil Kaan Akan, Fatma Güney",
       "topic": "world-models",
       "links": {
-        "Paper": "https://arxiv.org/abs/2203.13641",
-        "Project": "https://kuis-ai.github.io/stretchbev/"
-      }
+        "Project": "https://kuis-ai.github.io/stretchbev/",
+        "Paper": "https://arxiv.org/abs/2203.13641"
+      },
+      "thumbnail": "assets/projects/stretchbev.webp",
+      "thumbnail_source": "https://kuis-ai.github.io/stretchbev/data/figures/comp/2sec_gifs/test_4042_2sec.gif"
     },
     {
       "year": 2021,
@@ -420,8 +499,12 @@
       "authors": "Adil Kaan Akan, Erkut Erdem, Aykut Erdem, Fatma Güney",
       "topic": "world-models",
       "links": {
-        "Paper": "https://arxiv.org/abs/2108.02760"
-      }
+        "Project": "https://kuis-ai.github.io/slamp/",
+        "Paper": "https://arxiv.org/abs/2108.02760",
+        "Code": "https://github.com/kaanakan/slamp"
+      },
+      "thumbnail": "assets/publications/paper-25.webp",
+      "thumbnail_source": "https://kuis-ai.github.io/slamp/resources/method.jpg"
     }
   ],
   "people": [
@@ -439,18 +522,20 @@
     {
       "name": "Sertaç Derya",
       "role": "Group member",
-      "links": {}
+      "links": {},
+      "focus": "Uncertainty estimation in vision-language-action (VLA) models"
     },
     {
       "name": "Eren Gökmenler",
       "role": "MSc student",
       "links": {
         "LinkedIn": "https://tr.linkedin.com/in/eren-gokmenler-060a092b5"
-      }
+      },
+      "focus": "Reward learning in robotics"
     },
     {
       "name": "Eray Çakar",
-      "role": "Graduate researcher",
+      "role": "PhD student",
       "focus": "Autonomous driving · reward learning",
       "links": {
         "GitHub": "https://github.com/eraycakar"
@@ -476,34 +561,72 @@
       "role": "Group member",
       "links": {
         "LinkedIn": "https://tr.linkedin.com/in/melihok%C5%9Fak"
-      }
+      },
+      "focus": "Hierarchical reinforcement learning"
     },
     {
       "name": "Oğuzhan Genç",
       "role": "MSc student",
       "links": {
         "LinkedIn": "https://tr.linkedin.com/in/oguzhangnc"
-      }
+      },
+      "focus": "Online point tracking for robot policy learning"
     },
     {
       "name": "Pouya Shamshiri",
       "role": "Group member",
-      "links": {}
+      "links": {},
+      "focus": "3D motion from videos"
     },
     {
       "name": "Ahmet Mert Yazıcı",
       "role": "Group member",
-      "links": {}
+      "links": {},
+      "focus": "Corrective behavior learning for autonomous driving"
     }
   ],
   "alumni": [
-    "Nazir Nayal",
-    "Mısra Yavuz",
-    "Çağan Selim Çoban",
-    "Adil Kaan Akan",
-    "Taher Anjary",
-    "Volkan Aydingül",
-    "Ege Onat Özsüer"
+    {
+      "name": "Görkay Aydemir",
+      "role": "PhD student",
+      "institution": "University of Oxford",
+      "website": "https://gorkaydemir.github.io/"
+    },
+    {
+      "name": "Nazir Nayal",
+      "role": "PhD student",
+      "institution": "Max Planck Institute for Informatics"
+    },
+    {
+      "name": "Adil Kaan Akan",
+      "role": "Research Scientist",
+      "institution": "fal.ai"
+    },
+    {
+      "name": "Ege Onat Özsüer",
+      "role": "Research Engineer",
+      "institution": "Verve"
+    },
+    {
+      "name": "Mısra Yavuz",
+      "role": "Research Engineer",
+      "institution": "Codeway"
+    },
+    {
+      "name": "Çağan Selim Çoban",
+      "role": "Senior Performance Engineer",
+      "institution": "NVIDIA"
+    },
+    {
+      "name": "Volkan Aydingül",
+      "role": "Research Engineer",
+      "institution": "Codeway"
+    },
+    {
+      "name": "Taher Anjary",
+      "role": "",
+      "institution": ""
+    }
   ],
   "news": [
     {
@@ -565,6 +688,38 @@
       "title": "ERC Starting Grant: ENSURE",
       "description": "Five-year project on enabling self-driving in uncertain real environments.",
       "link": "https://ufukavrupa.org.tr/en/success-stories/fatma-guney-i-erc-2023-starting-grant-i-ensure-i-enabling-self-driving-uncertain"
+    }
+  ],
+  "events": [
+    {
+      "image": "assets/events/2026-12-18.jpg",
+      "title": "KUIS AI 6th anniversary",
+      "date": "December 2026",
+      "url": "https://www.instagram.com/avg_ku/p/DhGd1sckcao/"
+    },
+    {
+      "image": "assets/events/2026-10-09.jpg",
+      "title": "EUVIP 2026",
+      "date": "October 2026",
+      "url": "https://www.instagram.com/avg_ku/p/DeTdh4qALI1/"
+    },
+    {
+      "image": "assets/events/2026-07-24.jpg",
+      "title": "Group dinner",
+      "date": "July 2026",
+      "url": "https://www.instagram.com/avg_ku/p/DbL7Ez0gIjc/"
+    },
+    {
+      "image": "assets/events/2026-07-13.jpg",
+      "title": "Together in the lab",
+      "date": "July 2026",
+      "url": "https://www.instagram.com/avg_ku/p/Dau4PtLAkqi/"
+    },
+    {
+      "image": "assets/events/2026-06-05.jpg",
+      "title": "Conference moments",
+      "date": "June 2026",
+      "url": "https://www.instagram.com/avg_ku/p/DZOSPtxiix7/"
     }
   ]
 }
